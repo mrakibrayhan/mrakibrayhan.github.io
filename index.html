@@ -275,7 +275,7 @@
       </div>
       <div class="pub">
         <div class="title">PQ-uArch: lattice cryptography on embedded RISC-V pipelines</div>
-        <div class="venue"><strong>Md. Rakib Rayhan</strong>. Manuscript under review at Journal of Parallel and Distributed Computing (Elsevier). <span class="status">Under review</span></div>
+        <div class="venue"><strong>Md. Rakib Rayhan</strong>. Manuscript under review at Journal of Parallel and Distributed Computing (Elsevier), Q1 journal. <span class="status">Under review</span></div>
       </div>
       <div class="pub">
         <div class="title">KVTierSim: KV-cache tiering for long-context LLM decoding</div>
@@ -390,7 +390,7 @@
 
       <div class="project">
         <h3>Fixed-point scaled dot-product attention accelerator</h3>
-        <p>RTL accelerator for the attention operation at the core of transformer models, softmax(QK<sup>T</sup>/&radic;d<sub>k</sub>)&middot;V. One shared 18&times;18 MAC driven by an FSM handles every multiply, with Q8.8 fixed-point data, a LUT-based base-2 softmax that needs only one reciprocal per row, and row streaming so score memory grows as O(N). Verified bit-exact against a Python fixed-point model in Icarus Verilog, and within 1.5 LSB of floating point.</p>
+        <p>RTL accelerator for the attention operation at the core of transformer models, softmax(QK<sup>T</sup>/&radic;d<sub>k</sub>)&middot;V. One shared 18&times;18 MAC driven by an FSM handles every multiply, with Q8.8 fixed-point data, a LUT-based base-2 softmax that needs only one reciprocal per row, and row streaming so score memory grows as O(N). Verified bit-exact against a Python fixed-point model in Icarus Verilog, with at most 1.5 LSB error against floating point on typical data.</p>
         <div class="meta"><span>Verilog · AI hardware · Fixed-point · Icarus Verilog</span><a class="viewbtn" href="https://github.com/mrakibrayhan/simple-attention-accelerator" target="_blank" rel="noopener">View project</a></div>
       </div>
 
@@ -418,7 +418,7 @@
 
       <div class="project">
         <h3>Human-following robot car using Raspberry Pi Pico H</h3>
-        <p>Low-cost autonomous robot car, built as a team project, that follows a person or object using an ultrasonic sensor on a servo sweep and simple reactive control logic. It drives four geared DC motors through L298N drivers and accepts remote commands over Bluetooth from a mobile app.</p>
+        <p>Low-cost autonomous robot car, that follows a person or object using an ultrasonic sensor on a servo sweep and simple reactive control logic. It drives four geared DC motors through L298N drivers and accepts remote commands over Bluetooth from a mobile app.</p>
         <div class="meta"><span>Raspberry Pi Pico H · Embedded systems · Sensors</span><a class="viewbtn" href="https://github.com/mrakibrayhan/following-robot-with-raspberry-pi" target="_blank" rel="noopener">View project</a></div>
       </div>
 
@@ -499,10 +499,10 @@
     <div class="body">
       <dl class="skills">
         <dt>Hardware description</dt><dd>Verilog, VHDL</dd>
-        <dt>EDA tools</dt><dd>Intel Quartus, ModelSim, Questa, Logisim</dd>
+        <dt>EDA tools</dt><dd>Intel Quartus, ModelSim, Questa, Logisim, Icarus Verilog, Yosys and OpenSTA (open-source sky130 flow)</dd>
         <dt>Architectures</dt><dd>MIPS, RISC-V (RV32I, RV32IM), ARM</dd>
         <dt>FPGA</dt><dd>Intel Cyclone IV E (RZ-EasyFPGA A2.2); synthesis and implementation in Intel Quartus; on-board debugging with In-System Sources and Probes (ISSP) and In-System Memory Content Editor</dd>
-        <dt>Programming</dt><dd>C, C++, Python, Java, PHP, MIPS assembly</dd>
+        <dt>Programming</dt><dd>C, C++, Python (NumPy), Java, PHP, MIPS assembly</dd>
         <dt>Web</dt><dd>HTML, CSS, MySQL, Django</dd>
         <dt>Machine learning</dt><dd>CNNs, knowledge distillation, classical ML pipelines</dd>
       </dl>
